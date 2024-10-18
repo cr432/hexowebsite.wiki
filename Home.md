@@ -60,7 +60,7 @@
 ### Epic 3: Containerization & Orchestration
 **Description**: Provide guides on modern containerization and orchestration tools.
 
-[Epic 3 Issue A](https://github.com/cr432/hexowebsite/issues/13)
+[Epic 3 Issue A](https://github.com/cr432/hexowebsite/issues/13)  
 [Epic 3 Issue B](https://github.com/cr432/hexowebsite/issues/15)
 
 - **Story 3.1**: As a user, I want a guide on containerization so that I can learn the basics of using containers.
