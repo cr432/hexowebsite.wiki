@@ -31,7 +31,8 @@
 ### Epic 2: Development Environment & Tools
 **Description**: Guide users through setting up their development environment and tools.
 
-[Epic 2 Issue](https://github.com/cr432/hexowebsite/issues/5)
+[Epic 2 Issue A](https://github.com/cr432/hexowebsite/issues/1)  
+[Epic 2 Issue B](https://github.com/cr432/hexowebsite/issues/5)
 
 - **Story 2.1**: As a user, I want an article about WSL2 so that I can understand how to set up a Linux environment on Windows.
   - **Acceptance Criteria**:
