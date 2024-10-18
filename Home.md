@@ -13,6 +13,8 @@
 ### Epic 1: Website Structure
 **Description**: Establish the basic structure of the website to ensure easy navigation and access to content.
 
+[Epic 1 Issue](https://github.com/cr432/hexowebsite/issues/11)
+
 - **Story 1.1**: As a user, I want the website to have a title so that I can identify it easily.
   - **Acceptance Criteria**:
     - The title is displayed prominently on the homepage.
@@ -28,6 +30,8 @@
 
 ### Epic 2: Development Environment & Tools
 **Description**: Guide users through setting up their development environment and tools.
+
+[Epic 2 Issue](https://github.com/cr432/hexowebsite/issues/5)
 
 - **Story 2.1**: As a user, I want an article about WSL2 so that I can understand how to set up a Linux environment on Windows.
   - **Acceptance Criteria**:
@@ -56,6 +60,9 @@
 ### Epic 3: Containerization & Orchestration
 **Description**: Provide guides on modern containerization and orchestration tools.
 
+[Epic 3 Issue A](https://github.com/cr432/hexowebsite/issues/13)
+[Epic 3 Issue B](https://github.com/cr432/hexowebsite/issues/15)
+
 - **Story 3.1**: As a user, I want a guide on containerization so that I can learn the basics of using containers.
   - **Acceptance Criteria**:
     - The guide explains the concept of containerization with examples.
@@ -70,6 +77,8 @@
 
 ### Epic 4: Software Architecture & Best Practices
 **Description**: Guide users through best practices for building and maintaining software.
+
+[Epic 4 Issue](https://github.com/cr432/hexowebsite/issues/2)
 
 - **Story 4.1**: As a user, I want an article on the Twelve Factor App so that I can learn how to build scalable applications.
   - **Acceptance Criteria**:
@@ -92,6 +101,8 @@
 ### Epic 5: Monitoring & Maintenance
 **Description**: Teach users how to monitor and maintain applications effectively.
 
+[Epic 5 Issue](https://github.com/cr432/hexowebsite/issues/6)
+
 - **Story 5.1**: As a user, I want an article on monitoring so that I can learn how to track the performance of my applications.
   - **Acceptance Criteria**:
     - The article introduces common monitoring tools and metrics.
@@ -106,6 +117,8 @@
 
 ### Epic 6: Hexo-specific Customization
 **Description**: Customize the Hexo framework to meet the needs of the project.
+
+[Epic 6 Issue](https://github.com/cr432/hexowebsite/issues/9)
 
 - **Story 6.1**: As a developer, I want to customize the Hexo theme to match the website’s branding so that it looks professional.
   - **Acceptance Criteria**:
